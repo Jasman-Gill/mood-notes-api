@@ -1,0 +1,36 @@
+<%- include('../partials/head', { title }) %>
+
+    <body data-page="home">
+        <%- include('../partials/header') %>
+
+            <main class="page-shell">
+                <section class="hero-card">
+                    <p class="eyebrow">JOURNAL + SENTIMENT INSIGHT</p>
+                    <h1>Write once. Track your emotional trend over time.</h1>
+                    <p class="hero-copy">
+                        Mood Notes helps you capture daily thoughts and automatically detects mood patterns
+                        so you can understand how your week is really going.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="primary-button" href="/signup">Create Account</a>
+                        <a class="ghost-button" href="/login">I Already Have an Account</a>
+                    </div>
+                </section>
+
+                <section class="feature-grid">
+                    <article class="feature-card">
+                        <h2>Auto Mood Detection</h2>
+                        <p>Your note text is analyzed and labeled with mood so every entry becomes data.</p>
+                    </article>
+                    <article class="feature-card">
+                        <h2>Fast Dashboard</h2>
+                        <p>View your latest notes, filter by mood, and keep your journal clean and searchable.</p>
+                    </article>
+                    <article class="feature-card">
+                        <h2>Simple Flow</h2>
+                        <p>Sign up, log in, and start writing in less than a minute with no setup headache.</p>
+                    </article>
+                </section>
+            </main>
+
+            <%- include('../partials/footer') %>

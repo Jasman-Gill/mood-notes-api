@@ -1,0 +1,55 @@
+<%- include('../partials/head', { title }) %>
+
+    <body data-page="dashboard">
+        <%- include('../partials/header') %>
+
+            <main class="page-shell dashboard-shell">
+                <section class="hero-card compact">
+                    <p class="eyebrow">YOUR JOURNAL HUB</p>
+                    <h1>Dashboard</h1>
+                    <p class="hero-copy">Add a note, track mood trends, and manage your history.</p>
+                    <p id="user-greeting" class="helper-text">Loading profile...</p>
+                </section>
+
+                <section class="dashboard-grid">
+                    <article class="feature-card">
+                        <h2>Create Note</h2>
+                        <div id="note-message" class="message hidden"></div>
+                        <form id="note-form" class="app-form">
+                            <label for="title">Title</label>
+                            <input id="title" name="title" type="text" required />
+
+                            <label for="content">Content</label>
+                            <textarea id="content" name="content" rows="5" required></textarea>
+
+                            <button type="submit" class="primary-button">Save Note</button>
+                        </form>
+                    </article>
+
+                    <article class="feature-card">
+                        <h2>Mood Snapshot</h2>
+                        <div class="stats-grid" id="stats-grid"></div>
+                    </article>
+                </section>
+
+                <section class="feature-card">
+                    <div class="list-header">
+                        <h2>Recent Notes</h2>
+                        <div class="filter-wrap">
+                            <label for="mood-filter">Filter</label>
+                            <select id="mood-filter" name="mood">
+                                <option value="">All moods</option>
+                                <option value="happy">Happy</option>
+                                <option value="sad">Sad</option>
+                                <option value="angry">Angry</option>
+                                <option value="anxious">Anxious</option>
+                                <option value="excited">Excited</option>
+                                <option value="neutral">Neutral</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div id="notes-list" class="notes-list"></div>
+                </section>
+            </main>
+
+            <%- include('../partials/footer') %>

@@ -1,0 +1,31 @@
+<%- include('../partials/head', { title }) %>
+
+    <body data-page="signup">
+        <%- include('../partials/header') %>
+
+            <main class="page-shell">
+                <section class="form-card">
+                    <p class="eyebrow">START FRESH</p>
+                    <h1>Create your account</h1>
+                    <p class="hero-copy">Sign up and start tracking your notes with mood analytics.</p>
+
+                    <div id="form-message" class="message hidden"></div>
+
+                    <form id="signup-form" class="app-form">
+                        <label for="name">Name</label>
+                        <input id="name" name="name" type="text" required />
+
+                        <label for="email">Email</label>
+                        <input id="email" name="email" type="email" required />
+
+                        <label for="password">Password</label>
+                        <input id="password" name="password" type="password" required minlength="6" />
+
+                        <button type="submit" class="primary-button">Create Account</button>
+                    </form>
+
+                    <p class="helper-text">Already registered? <a href="/login">Login</a></p>
+                </section>
+            </main>
+
+            <%- include('../partials/footer') %>
